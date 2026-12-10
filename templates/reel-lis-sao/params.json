@@ -1,0 +1,13 @@
+{
+  "_comment": "Valores que mudam toda semana. Nada disto fica queimado nos clipes: os numeros vivem so nos overlays de texto.",
+  "origin": "Lisboa",
+  "destination": "São Paulo",
+  "genius_pick_eur": 593,
+  "typical_price_eur": 898,
+  "saving_eur": 305,
+  "saving_pct": 34,
+  "trip_days": 14,
+  "months_ahead": 6,
+  "price_date": "08/12/2026",
+  "route_url": "https://www.mytripgenius.com/voos/lisboa-sao-paulo"
+}

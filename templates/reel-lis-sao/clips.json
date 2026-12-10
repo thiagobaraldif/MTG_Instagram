@@ -1,0 +1,16 @@
+{
+  "_comment": "Clipes reais do Coverr (licenca gratuita). Protagonista: a mesma jovem viajante loira (cena Coverr yKuOF5H9NjJy, 2024, sem mascara). URL = https://cdn.coverr.co/videos/<id>/1080p.mp4",
+  "music": {
+    "name": "Discover (Coverr)",
+    "url": "https://cdn.coverr.co/audios/02-discover-JK3DMw/preview.mp3",
+    "file": "music.mp3"
+  },
+  "clips": {
+    "phone": "coverr-traveler-texting-in-hotel-hallway",
+    "window": "coverr-serenity-in-the-skies",
+    "hug": "coverr-friends-embrace-each-other-when-they-meet-5518",
+    "lisbon": "coverr-friends-walking-up-the-stairs-quickly-6024",
+    "walk": "coverr-ready-for-takeoff-traveler-with-suitcase",
+    "urban": "coverr-urban-journey-woman-with-suitcase"
+  }
+}
